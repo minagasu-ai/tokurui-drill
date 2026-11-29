@@ -1,7 +1,7 @@
 // 消防設備士 甲種特類 過去問ドリル — オフライン用の仕組み
 // 本体は端末に保存した版ですぐ開き、通信は「初回」と「更新があったとき」だけにする。
 // ドリルを更新したら VERSION を上げてアップロードする。
-const VERSION = 'v2';
+const VERSION = 'v3';
 const CACHE = 'tokurui-' + VERSION;
 const FILES = ['./index.html', './manifest.webmanifest', './icon-180.png', './icon-192.png', './icon-512.png'];
 
